@@ -38,23 +38,3 @@ Incoming Email → HTML to Text → Custom AI Prompt → Parse JSON → Data Val
 ## Current Functionality
 
 AppTrack has been successfully tested with both simulated and real application correspondence. The automation is capable of interpreting different email formats and distinguishing relevant recruitment communications from unrelated emails.
-
-## Future Development
-
-I would love to continue building upon this project and eventually make it available as a reusable automation template for other job seekers.
-
-- [x] Automated email processing
-- [x] Contextual AI interpretation
-- [x] Structured data extraction
-- [x] Application status classification
-- [x] Automated Excel integration
-- [x] Real world testing
-- [ ] Duplicate application prevention
-- [ ] Automatic updates to existing application records
-- [ ] Application performance dashboard
-- [ ] Publicly accessible automation template
-- [ ] Gmail integration
-
-## About the Developer
-
-My name is Kirstyn Navarro, and I have
