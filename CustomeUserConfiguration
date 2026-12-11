@@ -1,0 +1,65 @@
+# AppTrack | Configuration Instructions
+
+The provided solution contains the preconfigured automation, custom AI prompt, JSON schema, and conditional validation logic. Users will need to configure their own Microsoft account connections and Excel workbook before enabling the automation.
+
+## Installation
+
+1. Download AppTrack_1_0_0_2.zip from this repository.
+2. Navigate to Microsoft Power Automate.
+3. Select Solutions and import the downloaded ZIP file.
+4. Connect your own Microsoft accounts when prompted.
+5. Open the imported AppTrack workflow and keep it disabled until configuration is complete.
+
+## Outlook Configuration
+
+Open the When a new email arrives (V3) action and select your own Outlook connection and preferred email folder.
+
+The existing trigger conditions can be customized to accommodate different recruitment email formats.
+
+## Excel Configuration
+
+Create an Excel workbook containing the following column headers:
+
+| Company Name | Date of Application | Job Description |
+|---|---|---|
+
+Format the columns as an Excel table and save the workbook to OneDrive or SharePoint.
+
+Open the Add a row into a table action and replace the existing Location, Document Library, File, and Table parameters with your own workbook information.
+
+Verify the following column mappings:
+
+| Excel Column | Dynamic Content from Parse JSON |
+|---|---|
+| Company Name | CompanyName |
+| Date of Application | ApplicationDate |
+| Job Description | PositionTitle |
+
+## AI Configuration
+
+The custom AI prompt is included in the solution and has already been configured to interpret application confirmation emails.
+
+Verify that the prompt is selected within the Run a prompt action.
+
+The existing HTML conversion, AI input parameters, JSON schema, and conditional logic should not require modification unless you wish to customize the automation.
+
+## Testing
+
+Once your connections and workbook have been configured, save and enable the automation.
+
+Send yourself a sample application confirmation email and verify that the extracted information appears in your Excel table.
+
+## Additional Notes
+
+- Microsoft AI Builder access and sufficient AI capacity are required.
+- Organizational permissions may affect solution imports.
+- The current version identifies successful application confirmations.
+- Duplicate prevention is not currently implemented.
+- The automation has been tested in my own Microsoft environment. Compatibility with other environments has not yet been verified.
+
+Feel free to customize the workflow to accommodate your own application tracking needs.
+
+Enjoy!
+
+Kirstyn Navarro
+Kirstyn Navarro
